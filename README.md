@@ -1,4 +1,3 @@
-
 # Lokfor (LOK4)
 
 > **Local-first, offline-first utility apps for everyday life.**
@@ -22,15 +21,19 @@ Designed to be simple, private and accessible, Lokfor provides everyday tools wi
 
 ## 📱 Apps in the Suite
 
-| App | Package | Description | Status |
+Status reflects the current workspace state (Dec 2026).
+
+| App | Project / Package | Description | Status |
 | :--- | :--- | :--- | :--- |
-| **Lokfor Music** | `app.lokfor.music` | Lightweight offline music player with local library management, playlists, shuffle and audio customization. | 🚧 In Development |
-| **Lokfor Notes** | `app.lokfor.notes` | Simple, fast and distraction-free note-taking with locally stored notes. | 🚧 In Development |
-| **Lokfor Recipes** | `app.lokfor.recipes` | Personal offline cookbook to organize recipes, ingredients and meal plans. | 📋 Planned |
-| **Lokfor Calendar** | `app.lokfor.calendar` | Private local calendar for managing events, appointments and everyday schedules. | 📋 Planned |
-| **Lokfor Expenses** | `app.lokfor.expenses` | Lightweight expense tracker for managing personal finances, budgets and spending history. | 📋 Planned |
-| **Lokfor File Manager** | `app.lokfor.files` | Simple local file manager to browse, organize and manage files directly on your device. | 📋 Planned |
-| **Lokfor Beam** | `app.lokfor.beam` | Offline optical file and media sharing using light-based communication for fast device-to-device transfers without internet access. | 🔬 Research & Development |
+| **loka. Music** | `LokaMusic` · `com.privacysuite.lokamusic` | Offline music player with local library management, playlists and playback customization. | 🚧 In Development |
+| **loka. Note** | `LokaNote` · `com.lockforsuite.lokanote` | Simple, fast and distraction-free note-taking with locally stored notes. | 🚧 In Development |
+| **loka. Taste** | `LokaTaste` · `com.lockforsuite.lokataste` | Personal offline cookbook to organize recipes, ingredients and meal plans. | 🚧 In Development |
+| **loka. Expense** | `LokaExpense` · `com.lockforsuite.lokaexpense` | Expense tracker for personal and shared expenses, with statistics, filters/sorting, group splits and optimized debt settlement. Local-only data and JSON backup. | 🚧 In Development (new) |
+| **Lokfor Calendar** | — | Private local calendar for managing events, appointments and everyday schedules. | 📋 Planned |
+| **Lokfor File Manager** | — | Simple local file manager to browse, organize and manage files directly on your device. | 📋 Planned |
+| **lok4.beam** | `lok4beam` · `com.lokfor.beam` | Offline optical file/media sharing concept for device-to-device transfers without internet access. | 🔬 Research & Prototype |
+
+> Note: package IDs and app names shown above are the current development identifiers in this workspace and may change before public release.
 
 ---
 
@@ -55,8 +58,7 @@ Each application is designed to operate independently, without requiring a centr
 
 Lokfor focuses on building lightweight and efficient Android applications.
 
-- Native Android development.
-- Modern Android UI and platform technologies.
+- Native Android development (Kotlin + Jetpack Compose / modern Android platform).
 - Minimal dependencies and reduced application footprint.
 - No unnecessary background processes.
 - Efficient battery and resource usage.
@@ -78,7 +80,8 @@ The goal is to provide useful everyday applications while keeping the software s
 
 **Name:** Lokfor  
 **Stylized name:** LOK4  
-**Developer:** lok4.app
+**Developer:** Marco57589
+**Package:** com.lockforsuite.app
 
 **Philosophy:** Offline by design. Free. Lightweight. Private.
 
