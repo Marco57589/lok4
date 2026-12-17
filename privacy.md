@@ -17,14 +17,14 @@ This policy applies to the Lokfor apps published in this project, including:
 - No Lokfor account required.
 - No ads.
 - No analytics or tracking SDKs.
-- No personal data collected or transmitted to Lokfor servers.
+- No personal data collected or transmitted.
 - No cloud sync required.
 - App data is stored locally on your device.
 - Export/backup/share happens only when you choose it.
 
 ## Data We Collect
 
-**Lokfor apps do not collect, sell, or transmit personal data to Lokfor.**
+**Lokfor apps do not collect, sell, or transmit personal data.**
 
 The apps do not include advertising SDKs, analytics/telemetry SDKs, or third-party tracking code. We do not operate a backend that receives your personal content.
 
