@@ -14,7 +14,7 @@ This policy applies to the Lokfor apps published in this project, including:
 
 ## Summary
 
-- No Lokfor account required.
+- No account required.
 - No ads.
 - No analytics or tracking SDKs.
 - No personal data collected or transmitted.
