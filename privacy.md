@@ -1,6 +1,6 @@
 # Privacy Policy — Lokfor (LOK4)
 
-**Last updated:** December 10, 2026
+**Last updated:** December 17, 2026
 
 This Privacy Policy describes how **Lokfor / LOK4** apps handle information. Lokfor apps are designed to be local-first and privacy-respecting: your data stays on your device unless you explicitly choose to export or share it.
 
