@@ -28,7 +28,7 @@ Status reflects the current workspace state (Dec 2026).
 | **loka. Music** | `LokaMusic` · `com.privacysuite.lokamusic` | Offline music player with local library management, playlists and playback customization. Also works as a general audio player for any audio file, as a lightweight alternative to the system player. | Backup; share songs and playlists (as metadata or actual files). | 🚧 In Development |
 | **loka. Note** | `LokaNote` · `com.lockforsuite.lokanote` | Simple, fast and distraction-free note-taking with locally stored notes. | Backup and sharing of single notes or note sets via encrypted files. | 🚧 In Development |
 | **loka. Taste** | `LokaTaste` · `com.lockforsuite.lokataste` | Personal offline cookbook to organize recipes, ingredients and meal plans. | Backup and sharing of one or more recipes. | 🚧 In Development |
-| **loka. Expense** | `LokaExpense` · `com.lockforsuite.lokaexpense` | Expense tracker for personal and shared expenses, with statistics, filters/sorting, group splits and optimized debt settlement. | Backup only (local import/export). | 🚧 In Development (new) |
+| **loka. Expense** | `LokaExpense` · `com.lockforsuite.lokaexpense` | Expense tracker for personal and shared expenses, with statistics, filters/sorting, group splits and optimized debt settlement. | Backup only (local import/export). | 🧪 Closed Testing |
 | **Lokfor Calendar** | — | Private local calendar for managing events, appointments and everyday schedules. | — | 📋 Planned |
 | **Lokfor File Manager** | — | Simple local file manager to browse, organize and manage files directly on your device. | — | 📋 Planned |
 | **lok4.beam** | `lok4beam` · `com.lokfor.beam` | Offline optical file/media sharing concept for device-to-device transfers without internet access. | — (transfer-focused prototype) | 🔬 Research & Prototype |
@@ -68,9 +68,28 @@ The goal is to provide useful everyday applications while keeping the software s
 
 ---
 
-## 📄 Privacy & License
+## 🔐 Privacy Policies
 
 **Privacy Policy:** Lokfor applications are designed not to collect, transmit or share personal data. All personal content is stored locally on the user's device.
+
+Transparency is an essential part of Lokfor. Each application has its own privacy policy, describing how data is handled and how user privacy is protected.
+
+| App | Privacy Policy | Status |
+| :--- | :--- | :--- |
+| **loka. Expense** | [View Privacy Policy](https://marco57589.github.io/lok4/lockfor.expense/privacy.html) | ✅ Available |
+| **loka. Music** | [View Privacy Policy](https://marco57589.github.io/lok4/lockfor.music/privacy.html) | ✅ Available |
+| **loka. Note** | Coming soon | 🚧 In Development |
+| **loka. Taste** | Coming soon | 🚧 In Development |
+| **Lokfor Calendar** | Coming soon | 📋 Planned |
+| **Lokfor File Manager** | Coming soon | 📋 Planned |
+| **lok4.beam** | Coming soon | 🔬 Research |
+
+All privacy policies are publicly accessible and hosted through GitHub Pages.
+
+---
+
+## 📄 License
+
 
 **License:** [MIT License](LICENSE).
 
